@@ -6,7 +6,7 @@ import cli.Stdout
 import cli.Path
 import cli.Monotonic
 # Add new day imports here:
-# import Day01
+import Day01
 
 Day : {
 	num : Str,
@@ -22,7 +22,7 @@ main! = |_args| {
 	days : List(Day)
 	days = [
 		# Add new days here:
-		# { num: "01", solve: Day01.solve },
+		{ num: "01", solve: Day01.solve },
 	]
 
 	var $timings = []

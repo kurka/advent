@@ -9,9 +9,9 @@ Day00 :: [].{
 		}
 	}
 
-	parse_input = |_input| { foo: 42 }
+	parse_input = |input| input
 
-	solve_part_a = |input| input.foo
+	solve_part_a = |_input| 42
 
 	solve_part_b = |_input| 1337
 }

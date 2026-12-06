@@ -5,9 +5,18 @@ app [main!] {
 import cli.Stdout
 import cli.Path
 import cli.Monotonic
-# Add new day imports here:
 import Day01
 import Day02
+import Day03
+# import Day04
+# import Day05
+# import Day06
+# import Day07
+# import Day08
+# import Day09
+# import Day10
+# import Day11
+# import Day12
 
 Day : {
 	num : Str,
@@ -24,6 +33,16 @@ main! = |_args| {
 	days = [
 		{ num: "01", solve: Day01.solve },
 		{ num: "02", solve: Day02.solve },
+		{ num: "03", solve: Day03.solve },
+		# { num: "04", solve: Day04.solve },
+		# { num: "05", solve: Day05.solve },
+		# { num: "06", solve: Day06.solve },
+		# { num: "07", solve: Day07.solve },
+		# { num: "08", solve: Day08.solve },
+		# { num: "09", solve: Day09.solve },
+		# { num: "10", solve: Day10.solve },
+		# { num: "11", solve: Day11.solve },
+		# { num: "12", solve: Day12.solve },
 	]
 
 	var $timings = []

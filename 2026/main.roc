@@ -7,8 +7,8 @@ import cli.Path
 import cli.Monotonic
 import Day01
 import Day02
-import Day03
-# import Day04
+# import Day03
+import Day04
 # import Day05
 # import Day06
 # import Day07
@@ -33,8 +33,8 @@ main! = |_args| {
 	days = [
 		{ num: "01", solve: Day01.solve },
 		{ num: "02", solve: Day02.solve },
-		{ num: "03", solve: Day03.solve },
-		# { num: "04", solve: Day04.solve },
+		# { num: "03", solve: Day03.solve },
+		{ num: "04", solve: Day04.solve },
 		# { num: "05", solve: Day05.solve },
 		# { num: "06", solve: Day06.solve },
 		# { num: "07", solve: Day07.solve },
